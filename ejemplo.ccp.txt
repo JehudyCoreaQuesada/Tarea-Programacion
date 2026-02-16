@@ -1,0 +1,12 @@
+/*
+    Ejemplo de código en C++
+    Autor: Jehudy Corea
+*/
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    cout << "Hola, este es un archivo de ejemplo en C++ para Git." << endl;
+    return 0;
+}

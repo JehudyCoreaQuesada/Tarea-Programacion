@@ -1,0 +1,3 @@
+Este es el archivo 1.
+Contiene texto simple para la tarea de programación.
+Creado por: Jehudy Corea
